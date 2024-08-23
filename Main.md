@@ -1,8 +1,11 @@
 # TO-DO's:
 
 Planned compatibilities with the following Mods:
-* [Recurrent Complex](https://www.curseforge.com/minecraft/mc-mods/recurrent-complex)
 * [MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies)
+* [Pollution of the Realms](https://www.curseforge.com/minecraft/mc-mods/pollution-of-the-realms)
+
+* [Recurrent Complex](https://www.curseforge.com/minecraft/mc-mods/recurrent-complex)
+
 * [Additional Structures](https://www.curseforge.com/minecraft/mc-mods/additional-structures)
 * [Open Terrain Generator (OTG)](https://www.curseforge.com/minecraft/mc-mods/open-terrain-generator)
 * [SCP: Lockdown](https://www.curseforge.com/minecraft/mc-mods/scp-lockdown)
